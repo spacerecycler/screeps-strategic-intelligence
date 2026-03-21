@@ -1,4 +1,4 @@
-// tslint:disable:no-conditional-assignment
+/* eslint-disable */
 import { SourceMapConsumer } from "source-map";
 
 export class ErrorMapper {
@@ -27,7 +27,7 @@ export class ErrorMapper {
    */
   public static sourceMappedStackTrace(error: Error | string): string {
     const stack: string = error instanceof Error ? (error.stack as string) : error;
-    if (this.cache.hasOwnProperty(stack)) {
+    if (Object.prototype.hasOwnProperty.call(this.cache, stack)) {
       return this.cache[stack];
     }
 
@@ -76,9 +76,9 @@ export class ErrorMapper {
         if (e instanceof Error) {
           if ("sim" in Game.rooms) {
             const message = `Source maps don't work in the simulator - displaying original error`;
-            console.log(`${message}<br>${_.escape(e.stack)}`);
+            console.log(`<span style='color:red'>${message}<br>${_.escape(e.stack)}</span>`);
           } else {
-            console.log(`${_.escape(this.sourceMappedStackTrace(e))}`);
+            console.log(`<span style='color:red'>${_.escape(this.sourceMappedStackTrace(e))}</span>`);
           }
         } else {
           // can't handle it

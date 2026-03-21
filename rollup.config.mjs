@@ -1,9 +1,9 @@
 "use strict";
 
-import clear from "rollup-plugin-clear";
+import del from "rollup-plugin-delete";
 import resolve from "@rollup/plugin-node-resolve";
 import commonjs from "@rollup/plugin-commonjs";
-import typescript from "rollup-plugin-typescript2";
+import typescript from "@rollup/plugin-typescript";
 import screeps from "rollup-plugin-screeps";
 
 let cfg;
@@ -23,10 +23,11 @@ export default {
   },
 
   plugins: [
-    clear({ targets: ["dist"] }),
+    del({ targets: ["dist"] }),
     resolve(),
     commonjs(),
     typescript(),
     screeps({ config: cfg, dryRun: cfg == null }),
   ],
+  strictDeprecations: true
 };
