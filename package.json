@@ -1,7 +1,7 @@
 {
-  "name": "screeps-ai",
+  "name": "plnqux-screeps-bot",
   "version": "0.0.1",
-  "description": "Screeps AI implementation",
+  "description": "Screeps Bot implementation",
   "main": "index.js",
   "//": "If you add or change the names of destinations in screeps.json, make sure you update these scripts to reflect the changes",
   "scripts": {
@@ -18,33 +18,33 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/spacerecycler/screeps-ai.git"
+    "url": "git+https://github.com/plnqux/screeps-bot.git"
   },
   "author": "Spacerecycler <spacerecycler@gmail.com>",
   "license": "CC0-1.0",
   "bugs": {
-    "url": "https://github.com/spacerecycer/screeps-ai/issues"
+    "url": "https://github.com/plnqux/screeps-bot/issues"
   },
-  "homepage": "https://github.com/spacerecycler/screeps-ai",
+  "homepage": "https://github.com/plnqux/screeps-bot",
   "private": true,
   "engines": {
     "node": ">=22.9.0"
   },
   "devDependencies": {
-    "@eslint/js": "9",
-    "@rollup/plugin-commonjs": "29",
-    "@rollup/plugin-node-resolve": "16",
+    "@eslint/js": "^9.39.4",
+    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.0",
     "@types/lodash": "3.10.1",
-    "@types/node": "22",
+    "@types/node": "^22.19.15",
     "@types/screeps": "3.1.2",
-    "eslint": "9",
-    "prettier": "3",
-    "rollup": "4",
+    "eslint": "^9.39.4",
+    "prettier": "^3.8.1",
+    "rollup": "^4.59.0",
     "rollup-plugin-delete": "^3.0.2",
     "rollup-plugin-screeps": "^1.0.1",
-    "typescript": "5",
-    "typescript-eslint": "8"
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.57.1"
   },
   "dependencies": {
     "haikunator": "^2.1.2",
