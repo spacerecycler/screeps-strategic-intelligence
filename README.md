@@ -1,4 +1,4 @@
-# Screeps AI
+# Screeps Strategic Intelligence
 
 [![Build Status](https://travis-ci.org/spacerecycler/screeps-ai.svg?branch=master)](https://travis-ci.org/spacerecycler/screeps-ai)
 [![node](https://img.shields.io/badge/node-8.x.x-green.svg)](https://nodejs.org)
